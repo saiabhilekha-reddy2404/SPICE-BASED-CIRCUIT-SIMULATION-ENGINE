@@ -129,7 +129,7 @@ Refer to docs/working_principle.md for details.
 ## Author 
 SaiAbhilekha Reddy
 ## Language 
-C Programming language
+C++ Programming language
 
 ## Domain
 Electronics and Communication(ECE)
